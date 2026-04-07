@@ -14,7 +14,9 @@
     "deploy": "gh-pages -d dist"
   },
   "dependencies": {
+    "@fontsource/roboto": "^5.2.10",
     "axios": "^1.14.0",
+    "clsx": "^2.1.1",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
     "react-router-dom": "^7.14.0"
