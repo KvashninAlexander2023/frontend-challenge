@@ -163,7 +163,7 @@ const mokResolve = [
           width: 1050,
           height: 1126,
         },
-      ]
+      ] as CatImage[]
 
       //TODO Заменить моковые данные на запрос, добавить обработчик ошибок
       // запросы работают - долго загружаются данные
@@ -181,7 +181,7 @@ class CatsApi {
       // })
       // return res.data
 
-      const result = await new Promise((res) => {
+      const result:CatImage[] = await new Promise((res) => {
           setTimeout(()=>res(mokResolve), 2000)
       })
 
