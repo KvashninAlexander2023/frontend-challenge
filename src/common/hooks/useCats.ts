@@ -15,7 +15,7 @@ export function useCats() {
     dispatch({ type: 'SET_LOADING', payload: true })
 
     try {
-      const data = await catApi.getCats({ page: 0, limit: 15 })
+      const data = await catApi.getCats({ page: state.page, limit: 15 })
 
       dispatch({ type: 'ADD_CATS', payload: data })
       dispatch({ type: 'INCREMENT_PAGE' })
@@ -30,7 +30,7 @@ export function useCats() {
       dispatch({ type: 'SET_LOADING', payload: false })
       isLoadingRef.current = false
     }
-  }, [state.hasMore])
+  }, [state.hasMore, state.page])
 
   const toggleFavorite = useCallback((catId: string) => {
     dispatch({ type: 'TOGGLE_FAVORITE', payload: catId })

@@ -2,7 +2,7 @@ import { ImageCard } from "../common/components/ImageCard/ImageCard"
 import type { CatImage } from "../common/types"
 import s from './AllCats.module.css'
 
-interface FavoriteCatsProps {
+type FavoriteCatsProps = {
   favorites: CatImage[]
   toggleFavorite: (id: string) => void
 }
