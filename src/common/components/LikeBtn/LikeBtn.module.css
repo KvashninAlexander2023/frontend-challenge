@@ -1,0 +1,20 @@
+.likeBtn {
+  cursor: pointer;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  z-index: 10;
+  transition: var(--all-transition);
+  opacity: 0;
+  color: red;
+}
+
+.visible {
+  opacity: 1;
+}
