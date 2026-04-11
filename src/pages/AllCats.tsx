@@ -28,7 +28,6 @@ export function AllCats({ cats,
 
   return (
     <>
-      {loading && <p>Загружаем котиков...</p>}
       <div className={s.wrap}>
         {cats && cats.map((cat) => {
           return (
@@ -42,6 +41,7 @@ export function AllCats({ cats,
         })
         }
       </div>
+      {loading && <p>Загружаем котиков...</p>}
     </>)
 }
 
