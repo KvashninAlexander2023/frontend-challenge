@@ -18,3 +18,9 @@
 .visible {
   opacity: 1;
 }
+
+@media (hover: none) {
+  .likeBtn {
+    opacity: 1;
+  }
+}
