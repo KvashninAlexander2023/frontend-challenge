@@ -7,7 +7,6 @@
 .ul {
   display: flex;
   height: 100%;
-  
 }
 
 .nav {
@@ -19,8 +18,8 @@
   .nav {
     display: flex;
     justify-content: center;
-    margin-left: 0;         
-    gap: 16px;              
+    margin-left: 0;
+    gap: 16px;
   }
 }
 

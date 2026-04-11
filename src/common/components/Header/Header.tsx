@@ -6,8 +6,8 @@ import clsx from 'clsx'
 
 export function Header({ className = '', ...rest }) {
 
-    const getNavLinkStyle = ({ isActive }: { isActive: boolean }) => 
-    isActive ? `${s.linkBtn} ${s.active}` : s.linkBtn 
+  const getNavLinkStyle = ({ isActive }: { isActive: boolean }) =>
+    isActive ? `${s.linkBtn} ${s.active}` : s.linkBtn
 
   return (
     <header className={clsx(className, s.header)} {...rest}>
